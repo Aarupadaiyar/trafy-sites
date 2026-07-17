@@ -3,5 +3,12 @@
   "trailingSlash": false,
   "buildCommand": "echo \"static site, no build needed\"",
   "installCommand": "echo \"static site, no install needed\"",
-  "outputDirectory": "."
+  "outputDirectory": ".",
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "/engineers",
+      "permanent": false
+    }
+  ]
 }

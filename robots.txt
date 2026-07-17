@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.trafy.ai/sitemap.xml
+Sitemap: https://academy.trafy.ai/sitemap.xml
