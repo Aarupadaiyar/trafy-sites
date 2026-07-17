@@ -1,0 +1,5 @@
+# robots.txt for Trafy AI — replace trafy.ai with your real domain
+User-agent: *
+Allow: /
+
+Sitemap: https://trafy.ai/sitemap.xml
